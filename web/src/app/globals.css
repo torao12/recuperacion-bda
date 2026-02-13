@@ -1,0 +1,129 @@
+/* Paleta de Colores: Navy #2F4156, Teal #567C8D, Sky Blue #C8D9E6, Beige #F5EFEB */
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #F5EFEB; /* Beige */
+    color: #2F4156; /* Navy */
+    min-height: 100vh;
+}
+
+/* Barra de Navegación */
+.navbar {
+    background-color: #2F4156;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+    font-size: 1.25rem;
+    text-decoration: none;
+}
+
+.navbar-brand span {
+    color: #C8D9E6; /* Sky Blue */
+}
+
+/* Contenedor Principal */
+.main-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #2F4156;
+}
+
+/* --- ESTILO DE TABLA (COMO EN TU CAPTURA) --- */
+.table-wrapper {
+    background-color: white;
+    border-bottom: 3px solid #2F4156; /* Borde grueso inferior */
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-table thead th {
+    background-color: #2F4156; /* Fondo Navy */
+    color: white;
+    padding: 12px 24px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-right: 1px solid rgba(255,255,255,0.2);
+}
+
+.report-table tbody td {
+    padding: 15px 24px;
+    border: 1px solid #C8D9E6; /* Bordes Sky Blue */
+    font-size: 0.95rem;
+    color: #2F4156;
+}
+
+.report-table tbody tr:hover {
+    background-color: #F5EFEB;
+}
+
+/* Alineaciones */
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+/* --- BOTONES --- */
+.button-container {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s;
+}
+
+.btn-pagination {
+    background-color: #2F4156;
+    color: white;
+}
+
+.btn-pagination:hover {
+    background-color: #567C8D;
+}
+
+/* Dashboard Cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    border-color: #C8D9E6;
+}
